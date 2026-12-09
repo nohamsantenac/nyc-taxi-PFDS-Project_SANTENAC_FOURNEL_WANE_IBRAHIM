@@ -1,0 +1,9 @@
+pandas
+numpy
+pyarrow
+plotly
+dash
+mlxtend
+scikit-learn
+statsmodels
+jupyter
